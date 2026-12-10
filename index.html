@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>Book Celeb — Talent Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="google_translate_element" class="notranslate" aria-hidden="true" style="display:none"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home"><img src="images/book-celeb-logo.png" alt="Book Celeb" class="brand-logo"><span class="sr-only">Book Celeb</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#home" data-i18n="nav_search">Search</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-expanded="false"><span data-i18n="nav_categories">Talent Categories</span> <span aria-hidden="true">⌄</span></button>
+        <div class="nav-dropdown-menu" hidden>
+          <a href="#categories">DJs</a>
+          <a href="#categories">Bands</a>
+          <a href="#categories">Singers</a>
+          <a href="#categories">Comedians</a>
+          <a href="#categories">Magicians</a>
+          <a href="#categories">Speakers</a>
+          <a href="#categories">Children's Entertainers</a>
+          <a href="#categories">Circus Performers</a>
+        </div>
+      </div>
+      <a href="#how-it-works" data-i18n="nav_how">How It Works</a>
+      <a href="#booking-status" data-i18n="nav_status">Booking Status</a>
+    </nav>
+    <div class="header-actions">
+      <a class="join-link" href="#footer" data-i18n="nav_join">Join as Talent</a>
+      <button class="button button-green header-quote" data-open-quote data-i18n="nav_quote">Get a Quote</button>
+      <div class="language-widget"><button class="language-toggle" id="language-toggle" type="button" aria-expanded="false" aria-haspopup="listbox"><span id="language-flag">🇺🇸</span> <b id="language-code">EN</b> <span aria-hidden="true">⌄</span></button><div class="language-menu" id="language-menu" role="listbox" hidden></div></div><button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+    <nav class="mobile-menu" aria-label="Mobile navigation">
+      <a href="#home" data-i18n="nav_search">Search</a>
+      <a href="#categories" data-i18n="nav_categories">Talent Categories</a>
+      <a href="#how-it-works" data-i18n="nav_how">How It Works</a>
+      <a href="#booking-status" data-i18n="nav_status">Booking Status</a>
+      <a href="#footer" data-i18n="nav_join">Join as Talent</a>
+      <button data-open-quote data-i18n="nav_quote">Get a Quote →</button>
+    </nav>
+  </header>
+
+  <main id="home-page">
+    <section class="hero" id="home">
+      <img class="hero-image" id="hero-image" src="" alt="">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <h1 data-i18n="hero_title">Book world-class talent<br>for your event</h1>
+        <p data-i18n="hero_sub">Connect with top DJs, bands, comedians, and more. Get free quotes in minutes and book with confidence.</p>
+        <div class="hero-search-row">
+          <form class="hero-search" id="talent-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="What type of talent are you looking for?" aria-label="Search talent">
+            <button type="submit" aria-label="Search">→</button>
+          </form>
+          <Continuing from where it cut off — the first part of `index.html` above stays as-is, here is the rest:
+
+```html
+          <button class="button button-green hero-quote" data-open-quote data-i18n="nav_quote">Get a Quote</button>
+        </div>
+        <div class="popular-categories">
+          <a href="#categories" data-search="DJs">DJs</a>
+          <a href="#categories" data-search="Bands">Bands</a>
+          <a href="#categories" data-search="Singers">Singers</a>
+          <a href="#categories" data-search="Comedians">Comedians</a>
+          <a href="#categories" data-search="Magicians">Magicians</a>
+          <a href="#categories" data-search="Speakers">Speakers</a>
+        </div>
+      </div>
+      <div class="hero-dots" id="hero-dots" aria-label="Hero slides"></div>
+    </section>
+
+    <section class="how-section section" id="how-it-works">
+      <h2 data-i18n="how_title">How it works</h2>
+      <p class="section-subtitle" data-i18n="how_sub">Three simple steps to book talent in minutes.</p>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><h3 data-i18n="how_1_title">Send a request</h3><p data-i18n="how_1_text">Browse talent or tell us your vision and we’ll match you with the right fit for your event.</p></article>
+        <article class="step-card"><span class="step-number">02</span><h3 data-i18n="how_2_title">Receive free quotes</h3><p data-i18n="how_2_text">Get a clear breakdown of pricing and details so you know exactly what to expect before you book.</p></article>
+        <article class="step-card"><span class="step-number">03</span><h3 data-i18n="how_3_title">Confirm and book</h3><p data-i18n="how_3_text">Book your talent and we handle the contracts, invoicing and payment securely.</p></article>
+      </div>
+    </section>
+
+    <section class="categories-section section" id="categories">
+      <div class="section-heading">
+        <div><h2 data-i18n="cat_title">Browse by category</h2><p class="section-subtitle" data-i18n="cat_sub">Find the perfect performer for any occasion.</p></div>
+        <button class="view-all-button" id="clear-category-filter" type="button"><span data-i18n="cat_all">All categories</span> →</button>
+      </div>
+      <div class="category-tools">
+        <label class="category-search"><span aria-hidden="true">⌕</span><input id="category-search" type="search" placeholder="Find a talent category"></label>
+        <p id="category-status" aria-live="polite"></p>
+      </div>
+      <div class="category-grid" id="category-grid" role="group" aria-label="Talent categories"></div>
+      <p class="empty-message" id="category-empty" hidden data-i18n="cat_empty">No matching categories. Try another search.</p>
+    </section>
+
+    <section class="featured-section section" id="featured">
+      <div class="featured-heading">
+        <div><h2 id="talent-heading">Featured talent</h2><p class="section-subtitle" data-i18n="feat_sub">Hand-picked professionals ready to make your event unforgettable.</p></div>
+        <p class="talent-count" id="talent-count" aria-live="polite"></p>
+      </div>
+      <div class="talent-grid" id="talent-grid"></div>
+      <p class="empty-message" id="talent-empty" hidden data-i18n="feat_empty">No talent matches this category yet. Choose another category to keep browsing.</p>
+    </section>
+
+    <section class="testimonial-section" id="testimonials">
+      <div class="testimonial-content">
+        <h2 data-i18n="test_title">What our clients say</h2>
+        <blockquote id="testimonial-text"></blockquote>
+        <div class="testimonial-author">
+          <img id="testimonial-image" src="" alt="">
+          <div><strong id="testimonial-name"></strong><span id="testimonial-event"></span></div>
+        </div>
+        <div class="testimonial-dots" id="testimonial-dots" aria-label="Client testimonials"></div>
+      </div>
+    </section>
+
+    <section class="booking-cta">
+      <h2 data-i18n="cta_title">Ready to book talent?</h2>
+      <p data-i18n="cta_text">Tell us about your event and get free, no-obligation quotes from top performers in your area.</p>
+      <div class="cta-actions">
+        <button class="button button-green" data-open-quote><span data-i18n="nav_quote">Get a Quote</span> →</button>
+        <a class="button button-dark-outline" href="#categories" data-i18n="cta_browse">Browse Talent</a>
+      </div>
+    </section>
+  </main>
+
+  <main id="profile-page" hidden>
+    <section class="profile-hero">
+      <div class="profile-hero-inner">
+        <img class="profile-photo" id="profile-photo" src="" alt="">
+        <div class="profile-details">
+          <a class="profile-category" id="profile-category" href="#categories"></a>
+          <h1 id="profile-name"></h1>
+          <p class="profile-description" id="profile-description"></p>
+          <div class="profile-facts"><span id="profile-location"></span><span id="profile-years"></span></div>
+          <h2 class="profile-price" data-i18n="price_on_request">Price on request</h2>
+          <div class="profile-actions">
+            <button class="button button-green" data-open-booking><span data-i18n="book_now">Book Now</span> →</button>
+            <button class="button button-outline-dark" data-open-booking data-i18n="nav_quote">Get a Quote</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-request" id="booking-request">
+      <div class="booking-request-header">
+        <img id="booking-thumb" src="" alt="">
+        <div><span data-i18n="booking_req_label">BOOKING REQUEST</span><h2 id="booking-talent-name"></h2><p id="booking-talent-category"></p></div>
+      </div>
+      <div class="booking-form-wrap">
+        <form id="booking-form">
+          <section class="form-section">
+            <h2 data-i18n="form_your_details">Your details</h2>
+            <div class="form-grid">
+              <label><span data-i18n="form_full_name">Full name</span> <i>*</i><input name="fullName" autocomplete="name" required></label>
+              <label><span data-i18n="form_email">Email address</span> <i>*</i><input name="email" type="email" autocomplete="email" required></label>
+              <label><span data-i18n="form_phone">Phone number</span> <i>*</i><input name="phone" type="tel" autocomplete="tel" required></label>
+              <label><span data-i18n="form_gender">Gender</span><select name="gender"><option>Prefer not to say</option><option>Female</option><option>Male</option><option>Non-binary</option><option>Self-describe</option></select></label>
+              <label class="full-width"><span data-i18n="form_address">Address</span><input name="address" autocomplete="street-address"></label>
+            </div>
+          </section>
+          <section class="form-section">
+            <h2 data-i18n="form_event_details">Event details</h2>
+            <div class="form-grid">
+              <label><span data-i18n="form_event_type">Event type</span> <i>*</i><select name="eventType" required><option value="">Select event type</option><option>Wedding</option><option>Birthday</option><option>Corporate event</option><option>Private party</option><option>Festival</option><option>Other</option></select></label>
+              <label><span data-i18n="form_event_date">Event date</span> <i>*</i><input name="eventDate" type="date" required></label>
+              <label><span data-i18n="form_start">Start time</span><input name="startTime" type="time"></label>
+              <label><span data-i18n="form_end">End time</span><input name="endTime" type="time"></label>
+              <label><span data-i18n="form_guests">Expected guests</span><input name="guestCount" type="number" min="1" placeholder="e.g. 120"></label>
+              <label><span data-i18n="form_duration">Duration</span> <i>*</i><select name="duration" required><option value="">Select duration</option><option>1 hour</option><option>2 hours</option><option>3 hours</option><option>4 hours</option><option>5 hours</option><option>Full day</option></select></label>
+              <label><span data-i18n="form_attendees">Attendees</span> <i>*</i><select name="attendees" required><option value="">Select attendees</option><option>1-50</option><option>51-100</option><option>101-200</option><option>201-500</option><option>500+</option></select></label>
+              <label><span data-i18n="form_age">Age range</span> <i>*</i><select name="ageRange" required><option value="">Select age range</option><option>Under 18</option><option>18-25</option><option>26-40</option><option>41-60</option><option>60+</option><option>Mixed ages</option></select></label>
+              <label><span data-i18n="form_budget">Budget</span><select name="budget"><option value="">Choose a budget range</option><option>Under $1,000</option><option>$1,000–$5,000</option><option>$5,000–$10,000</option><option>$10,000+</option><option>Not sure yet</option></select></label>
+              <label class="full-width"><span data-i18n="form_venue">Venue / event address</span><input name="venue" placeholder="Venue name, city, or address"></label>
+              <label class="full-width"><span data-i18n="form_notes">What it's for</span><textarea name="notes" rows="5" placeholder="e.g. entertainment"></textarea></label>
+            </div>
+          </section>
+          <label class="consent"><input name="contactConsent" type="checkbox" required><span data-i18n="form_consent">I agree to be contacted about this booking request.</span> <i>*</i></label>
+          <button class="button button-green submit-booking" type="submit"><span data-i18n="form_submit">Send booking request</span> →</button>
+          <p class="booking-disclaimer" data-i18n="form_disclaimer">Your details are sent securely to Book Celeb to a booking service.</p>
+        </form>
+        <div class="booking-success" id="booking-success" role="status" hidden><div class="booking-payment-step" id="booking-payment-step"><div class="booking-payment-inner"><span class="payment-pill">₿ NEXT STEP - SECURE YOUR BOOKING</span><h3>Pay your deposit with Crypto</h3><p>Your booking is saved. Pay deposit with USDT to secure talent. Scan QR, send, then send proof on Email.</p><div class="booking-payment-actions"><button class="button button-green" type="button" data-open-crypto>₿ Pay Deposit with Crypto → Scan QR Code</button><button class="button button-outline" type="button" data-close-payment-step>I'll Pay Later</button></div></div></div>
+          <div class="success-mark">✓</div>
+          <h2 data-i18n="success_title">Request received</h2>
+          <p><span data-i18n="success_text">Your booking request has been saved. Reference:</span> <strong id="success-reference"></strong></p>
+          <p class="booking-disclaimer" data-i18n="success_keep">Keep this reference to check your booking status.</p>
+          <div class="success-actions">
+            <button class="button button-green" type="button" id="success-view-receipt"><span data-i18n="view_receipt">View receipt</span> →</button>
+            <button class="button button-outline-dark" type="button" id="success-view-status" data-i18n="nav_status">Booking Status</button>
+            <button class="button button-outline-dark" type="button" data-back-home data-i18n="back_talent">Back to talent</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="#home">Book Celeb</a>
+        <p data-i18n="footer_about">Discover and book top talent for your events. Secure booking, transparent pricing, satisfaction guaranteed.</p>
+        <div class="social-links"><a href="#footer" aria-label="Instagram">◎</a><a href="#footer" aria-label="X / Twitter">𝕏</a><a href="#footer" aria-label="LinkedIn">in</a></div>
+      </div>
+      <div class="footer-column"><h3>CATEGORIES</h3><a href="#categories">DJs</a><a href="#categories">Bands</a><a href="#categories">Singers</a><a href="#categories">Comedians</a><a href="#categories">Magicians</a><a href="#categories">Speakers</a><a href="#categories">Children's Entertainers</a><a href="#categories">Circus Performers</a></div>
+      <div class="footer-column"><h3>COMPANY</h3><a href="#how-it-works" data-i18n="nav_how">How It Works</a><a href="#footer">Blog</a><a href="#footer" data-i18n="nav_join">Join as Talent</a><a href="#booking-status" data-i18n="nav_status">Booking Status</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Book Celeb. All rights reserved.</span><div><a href="#footer">Privacy Policy</a><a href="#footer">Terms of Service</a></div></div>
+  </footer>
+  </div>
+  <!-- BOOK CELEB - GET A QUOTE - PROFESSIONAL -->
+  <div class="modal" id="quote-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-quote></div>
+    <section class="quote-dialog quote-dialog-new" role="dialog" aria-modal="true" aria-labelledby="quote-title">
+      <button class="modal-close" data-close-quote aria-label="Close">×</button>
+      <div class="quote-head"><span class="quote-pill">✦ FREE QUOTE · NO OBLIGATION</span><h2 id="quote-title">Get a Quote</h2><p>Tell us about your event. We match you with the right talent and send a clear, free quote — no hidden fees.</p></div>
+      <form id="quote-form" class="quote-form-new">
+        <div class="quote-grid">
+          <label><span>Talent category *</span><select name="category" required><option value="">Choose a category</option><option>DJs</option><option>Bands</option><option>Singers</option><option>Comedians</option><option>Magicians</option><option>Speakers</option><option>Children's Entertainers</option><option>Circus Performers</option></select></label>
+          <label><span>Event location *</span><input name="location" required placeholder="City or ZIP code"></label>
+          <label><span>Event date</span><input name="event_date" type="date"></label>
+          <label><span>Event type</span><select name="event_type"><option value="">Select (optional)</option><option>Wedding</option><option>Birthday</option><option>Corporate Event</option><option>Concert</option><option>Church / Religious</option><option>School Event</option><option>Other</option></select></label>
+          <label class="quote-full"><span>Email address *</span><input name="email" type="email" required placeholder="you@example.com"></label>
+          <label class="quote-full"><span>What is it for? <small>(optional)</small></span><textarea name="details" rows="2" placeholder="e.g. Wedding in Lagos, 200 guests, need a DJ for 5 hours..."></textarea></label>
+        </div>
+        <button class="button button-green quote-submit" type="submit" id="quote-submit-btn">Get My Free Quote →</button>
+        <p class="quote-note">✔ Free &amp; no obligation &nbsp;·&nbsp; ✔ Reply within 24 hours &nbsp;·&nbsp; ✔ Your details stay private</p>
+      </form>
+      <div class="quote-success-new" id="quote-success" hidden>
+        <div class="quote-success-icon">✓</div><h3>Request received — thank you!</h3><p>Your quote request has been <strong>saved to Book Celeb</strong>.</p><p class="quote-success-ref">Your reference: <strong id="quote-reference">—</strong></p><p class="quote-success-sub">Keep this reference. We will email you a free quote within 24 hours.<br>Use <strong>Booking Status</strong> in the menu to check it later.</p>
+        <div class="quote-success-actions"><button class="button button-green" type="button" id="quote-success-status">Check Booking Status →</button><button class="button button-outline-dark" type="button" data-close-quote>Done</button></div>
+      </div>
+    </section>
+  </div>
+
+
+
+
+  <div class="modal" id="crypto-modal" aria-hidden="true"><div class="modal-backdrop" data-close-crypto></div><section class="quote-dialog quote-dialog-new" role="dialog" aria-modal="true"><button class="modal-close" data-close-crypto aria-label="Close">×</button><div class="quote-head"><span class="quote-pill">₿ CRYPTO PAYMENT · BOOK CELEB</span><h2>Pay with Crypto — Scan QR Code</h2><p>Scan with Binance, Trust Wallet, Bybit. Send <strong>USDT only</strong>.</p></div><div style="text-align:center;padding:20px 28px 26px"><img src="images/qr code.jpeg" alt="Book Celeb Crypto QR Code — Scan to Pay" class="crypto-qr">
+        <p class="crypto-url-line"><strong>Crypto URL / Wallet:</strong><br><span id="crypto-url-text">3996QCbYA4b2zxqvTFvRd8Zu22ZCXfqxjA</span></p><p><strong>Send USDT (BEP20)</strong></p><div class="crypto-address"><strong>Wallet Address:</strong><br><span id="crypto-address-text">3996QCbYA4b2zxqvTFvRd8Zu22ZCXfqxjA</span></div><button class="button button-green" type="button" id="copy-crypto-address">📋 Copy Wallet Address</button><div class="paid-proof-box" style="background:#e8f5d6;border-radius:12px;padding:16px;margin-top:16px;text-align:left"><strong>✅ Already paid? Send us proof on Email:</strong><div class="quote-grid" style="margin-top:12px"><label><span>Your name</span><input id="crypto-payer-name" placeholder="e.g. Ada Johnson"></label><label><span>Amount (USDT)</span><input id="crypto-amount" type="number" placeholder="e.g. 50"></label><label><span>Your email</span><input id="crypto-payer-email" type="email" placeholder="you@example.com"></label><label class="quote-full"><span>Transaction ID</span><input id="crypto-tx-id" placeholder="Paste from wallet"></label></div><button class="button button-green quote-submit" type="button" id="i-have-paid-btn" style="background:#1a2b00">✉️ I Have Paid — Send Proof on Email →</button>
+          <button class="button button-green quote-submit" type="button" id="send-crypto-proof-btn" style="background:#1a2b00;margin-top:10px">✉️ Send →</button>
+          <p class="quote-note" style="margin-top:8px">Send opens Gmail compose to <strong>celebbook9@gmail.com</strong> with your receipt details already typed. Just attach your screenshot and press Send.</p></div></div></section></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <section class="booking-status-page" id="booking-status" hidden>
+    <div class="booking-status-wrap">
+      <h2 data-i18n="nav_status">Booking Status</h2>
+      <p class="section-subtitle" data-i18n="status_sub">Find your request by reference, or view your latest booking.</p>
+      <form class="status-lookup" id="status-lookup">
+        <input id="status-reference-input" type="text" placeholder="Enter reference e.g. VFF8ETRV" aria-label="Booking reference">
+        <button class="button button-green" type="submit" data-i18n="status_check">Check status</button>
+      </form>
+      <p class="status-error" id="status-error" hidden data-i18n="status_not_found">No booking found with that reference. Check it and try again.</p>
+      <div id="status-list"></div>
+      <p class="empty-message" id="status-empty" hidden data-i18n="status_empty">No bookings yet. Send a booking request to see it here.</p>
+    </div>
+  </section>
+
+  <div class="modal receipt-modal" id="receipt-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-receipt></div>
+    <section class="receipt-dialog" role="dialog" aria-modal="true" aria-labelledby="receipt-title">
+      <button class="modal-close" data-close-receipt aria-label="Close">×</button>
+      <div class="receipt-actions no-print">
+        <button class="button button-green" type="button" id="receipt-download-btn" data-i18n="download_receipt">Download receipt</button>
+        <button class="button button-outline-dark" type="button" id="receipt-print-btn" data-i18n="print_pdf">Print / Save as PDF</button>
+      </div>
+      <div id="receipt-print-area">
+        <div class="receipt-top">
+          <strong class="receipt-brand">Book Celeb</strong>
+          <div class="receipt-meta">
+            <span class="receipt-label">BOOKING RECEIPT</span>
+            <strong class="receipt-ref" id="receipt-reference">VFF8ETRV</strong>
+            <span id="receipt-issued">Issued December 7, 2026</span>
+            <span class="status-pill" id="receipt-status">Pending</span>
+          </div>
+        </div>
+        <hr class="receipt-rule">
+        <div class="receipt-columns">
+          <div><h3>BOOKING DETAILS</h3><dl class="receipt-dl" id="receipt-booking-dl"></dl></div>
+          <div><h3>CLIENT</h3><dl class="receipt-dl" id="receipt-client-dl"></dl></div>
+        </div>
+        <div class="receipt-requirement"><h3>REQUIREMENT</h3><p id="receipt-requirement">entertainment</p></div>
+        <div class="receipt-footer no-print"><p data-i18n="receipt_thanks">Thank you for booking with Book Celeb. We will contact you to confirm availability.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  
+  <script src="script.js"></script>
+</body>
+</html>
